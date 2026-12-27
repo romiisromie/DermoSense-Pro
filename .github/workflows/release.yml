@@ -37,6 +37,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          zip -r "dermosense-pro-$GITHUB_REF_NAME.zip" index.html icon.svg manifest.webmanifest sw.js src docs LICENSE README.md
+          zip -r "dermosense-pro-$GITHUB_REF_NAME.zip" index.html device.html vendor icon.svg manifest.webmanifest sw.js src docs LICENSE README.md
           awk -v v="## ${GITHUB_REF_NAME#v} " 'index($0 " ", v)==1 {on=1; next} /^## /{on=0} on' CHANGELOG.md > notes.md
           gh release create "$GITHUB_REF_NAME" "dermosense-pro-$GITHUB_REF_NAME.zip" --verify-tag --title "DermoSense Pro $GITHUB_REF_NAME" --notes-file notes.md

@@ -1,6 +1,7 @@
 // Network first, cache as a fallback: users always get the latest version when online.
-const CACHE = 'dermosense-v1';
-const FILES = ['./', 'index.html', 'icon.svg', 'manifest.webmanifest', 'src/styles.css', 'src/core.js', 'src/simulator.js', 'src/i18n.js', 'src/app.js'];
+const CACHE = 'dermosense-v2';
+const FILES = ['./', 'index.html', 'icon.svg', 'manifest.webmanifest', 'src/styles.css', 'src/core.js', 'src/simulator.js', 'src/i18n.js', 'src/app.js',
+  'device.html', 'src/device.css', 'src/patch.js', 'src/device.js', 'vendor/three.min.js', 'docs/patch.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES)).then(() => self.skipWaiting()));

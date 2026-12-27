@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 - 2026-12-28
+
+### Added
+- Device page: an interactive 3D concept of the patch that opens into five layers.
+- Descriptions of every layer and sensor in Russian, Kazakh and English.
+- A static picture and the same parts list for browsers without WebGL.
+
 ## 1.0.0 - 2026-12-27
 
 First release: the static mockup is now a working prototype.

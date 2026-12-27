@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Устройство пластыря — DermoSense Pro</title>
+<meta name="description" content="Interactive 3D concept of the DermoSense Pro patch: layers and sensors.">
+<meta name="theme-color" content="#020814">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/styles.css">
+<link rel="stylesheet" href="src/device.css">
+</head>
+<body>
+<div class="app-container">
+  <header class="header">
+    <div class="logo">
+      <div class="logo-icon" aria-hidden="true">🩺</div>
+      <div>
+        <div class="logo-text">DermoSense</div>
+        <div class="logo-sub">Pro Prototype</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <a class="btn" href="index.html" data-i18n="v_back"></a>
+      <select class="lang-select" id="lang" data-i18n-label="language">
+        <option value="ru">RU</option>
+        <option value="kk">KZ</option>
+        <option value="en">EN</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="device">
+    <h1 data-i18n="v_title"></h1>
+    <p class="device-lead" data-i18n="v_lead"></p>
+    <div class="device-grid">
+      <div>
+        <div class="stage" id="stage">
+          <canvas id="scene" role="img" data-i18n-label="v_canvas"></canvas>
+          <div class="markers" id="markers" aria-hidden="true"></div>
+        </div>
+        <div class="controls" id="controls">
+          <button class="btn" id="toggle"></button>
+          <input id="explode" type="range" min="0" max="100" value="0" data-i18n-label="v_slider">
+          <button class="btn" id="left" data-i18n-label="v_left">↺</button>
+          <button class="btn" id="right" data-i18n-label="v_right">↻</button>
+          <button class="btn" id="top" data-i18n="v_top"></button>
+          <button class="btn" id="skin" data-i18n="v_skin"></button>
+        </div>
+        <div class="fallback" id="fallback" hidden>
+          <img src="docs/patch.png" alt="">
+          <p data-i18n="v_fallback"></p>
+        </div>
+      </div>
+      <div>
+        <div class="info" aria-live="polite">
+          <h2 id="infoTitle"></h2>
+          <p id="infoText"></p>
+        </div>
+        <ol class="layers" id="layers"></ol>
+      </div>
+    </div>
+    <p class="device-note" data-i18n="v_note"></p>
+  </main>
+  <noscript>JavaScript is required to view the 3D model.</noscript>
+</div>
+<script src="vendor/three.min.js"></script>
+<script src="src/i18n.js"></script>
+<script src="src/patch.js"></script>
+<script src="src/device.js"></script>
+</body>
+</html>
