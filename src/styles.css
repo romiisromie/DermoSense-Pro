@@ -1017,3 +1017,5 @@ button, input, textarea, select { font-family: inherit; }
 .phone-notif.visible, .check-result.visible { animation: none; }
 .notif-body { font-size: 14px; color: var(--text-primary); }
 @media (max-width: 768px) { .header { position: static; } }
+a.btn { text-decoration: none; }
+@media (max-width: 768px) { .header-actions { flex-wrap: wrap; } .btn { white-space: nowrap; } }
