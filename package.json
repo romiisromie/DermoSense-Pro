@@ -1,0 +1,12 @@
+{
+  "name": "dermosense-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remote health monitoring prototype for elderly people in villages without doctors",
+  "license": "MIT",
+  "author": "Ramina Ibraimova",
+  "homepage": "https://dermo-sense-pro.vercel.app",
+  "repository": { "type": "git", "url": "git+https://github.com/romiisromie/DermoSense-Pro.git" },
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}
