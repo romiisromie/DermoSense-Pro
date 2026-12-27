@@ -2,16 +2,12 @@
 
 ## 1.1.0 - 2026-12-28
 
+First release: the static mockup is now a working prototype.
+
 ### Added
 - Device page: an interactive 3D concept of the patch that opens into five layers.
 - Descriptions of every layer and sensor in Russian, Kazakh and English.
 - A static picture and the same parts list for browsers without WebGL.
-
-## 1.0.0 - 2026-12-27
-
-First release: the static mockup is now a working prototype.
-
-### Added
 - Live simulation of four fictional patients with six scenarios: normal, fall, fever, hypoxia, tachycardia, arrhythmia.
 - Alerts calculated from readings, with acknowledgement and an event log.
 - 90-minute temperature forecast based on the recent trend.
